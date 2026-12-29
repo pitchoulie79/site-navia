@@ -1,0 +1,15 @@
+Open Sans
+Digitized data copyright © 2010-2011, Google Corporation.
+Licensed under the Apache License, Version 2.0 (LICENSE-OPEN-SANS.txt).
+Modifications for this project: Latin character subset and WOFF2 conversion.
+The original TTF files supplied by the user remain unchanged in typo/.
+
+Youth — AllCaps
+Under License AllCaps © 2021 AllCaps.
+https://www.allcapstype.com/licensing
+The intact Trial OTF files in preview/ are for the private local preview only.
+They must not be published or distributed. They are excluded from every static build.
+For publication supply the original licensed WOFF2 files from AllCaps.
+
+Plus Jakarta Sans — The Plus Jakarta Sans Project Authors (2020).
+SIL Open Font License 1.1 (LICENSE-PLUS-JAKARTA-SANS.txt). Local Latin WOFF2 via Fontsource.
