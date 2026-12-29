@@ -4,14 +4,14 @@
 
 ## Coaching individuel
 
-- [Cyclisme](/coaching-cyclisme-longue-distance/): Prépare ta longue distance à vélo avec Noëlie Alexandre. Plan cycliste individualisé sur NOLIO, analyse quotidienne et briefing avant chaque épreuve.
-- [Triathlon](/coaching-triathlon/): Prépare ton premier Ironman ou ton prochain triathlon avec Noëlie Alexandre. Un plan pour les trois disciplines et un suivi à distance en France et en Suisse.
-- [Course à pied](/coaching-course-a-pied/): Du marathon sur route au trail et à l’ultra, Noëlie Alexandre prépare tes semaines de course à pied sur NOLIO. Suivi individuel en France et en Suisse.
+- [Cyclisme](/site-navia/coaching-cyclisme-longue-distance/): Prépare ta longue distance à vélo avec Noëlie Alexandre. Plan cycliste individualisé sur NOLIO, analyse quotidienne et briefing avant chaque épreuve.
+- [Triathlon](/site-navia/coaching-triathlon/): Prépare ton premier Ironman ou ton prochain triathlon avec Noëlie Alexandre. Un plan pour les trois disciplines et un suivi à distance en France et en Suisse.
+- [Course à pied](/site-navia/coaching-course-a-pied/): Du marathon sur route au trail et à l’ultra, Noëlie Alexandre prépare tes semaines de course à pied sur NOLIO. Suivi individuel en France et en Suisse.
 
 ## Repères
 
-- [Noëlie Alexandre](/#noelie)
-- [Méthode](/#methode)
-- [Formules et engagement](/#accompagnement): Origine 200 €/mois, Essor 300 €/mois, quatre mois minimum.
-- [Questions fréquentes](/#faq)
-- [Contact Instagram](/#contact)
+- [Noëlie Alexandre](/site-navia/#noelie)
+- [Méthode](/site-navia/#methode)
+- [Formules et engagement](/site-navia/#accompagnement): Origine 200 €/mois, Essor 300 €/mois, quatre mois minimum.
+- [Questions fréquentes](/site-navia/#faq)
+- [Contact Instagram](/site-navia/#contact)
